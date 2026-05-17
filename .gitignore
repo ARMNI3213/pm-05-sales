@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+packages/
+*.pdb
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Misc
+*.log
+Thumbs.db
